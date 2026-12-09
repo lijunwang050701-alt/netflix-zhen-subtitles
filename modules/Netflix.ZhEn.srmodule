@@ -1,0 +1,9 @@
+#!name = Netflix 中英双语 · Apple TV
+#!desc = 简体中文翻译＋英文原字幕（Google 翻译）。保持字幕分段原长，放不下时只显示中文，再放不下保留原字幕。使用时请停用 DualSubs: Netflix。
+#!version = 1.0.0
+#!homepage = https://github.com/lijunwang050701-alt/netflix-zhen-subtitles
+[Script]
+Netflix.ZhEn = type=http-request, pattern=^https?:\/\/[^/]+\.oca\.nflxvideo\.net\/\?o=\d+&v=\d+&e=\d+&t=.+, requires-body=0, timeout=35, script-path=https://raw.githubusercontent.com/lijunwang050701-alt/netflix-zhen-subtitles/main/dist/Netflix.ZhEn.bundle.js, argument=Provider=Google&SourceLanguage=AUTO&Position=zh-first&Layout=bilingual
+[MITM]
+hostname = %APPEND% *.oca.nflxvideo.net
+tcp-connection = true

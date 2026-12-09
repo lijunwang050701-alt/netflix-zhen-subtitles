@@ -1,0 +1,12 @@
+Netflix-ZhEn-Subtitles
+
+Derived from Netflix-ZhAr-Subtitles, Copyright (c) 2026 Ameder0201, MIT License
+(https://github.com/Ameder0201/Netflix-ZhAr-Subtitles). The upstream license text is in LICENSE.
+
+Changes from upstream:
+- Second subtitle line is the original cue text instead of an Arabic translation.
+- When the bilingual text cannot fit the segment's original byte length, a Chinese-only
+  layout is tried before falling back to the original subtitles.
+- Google provider only; DeepL, OpenCC dictionary and template-based arguments removed.
+- Module arguments are literal; missing or unexpanded arguments fall back to defaults.
+- New simulation test harness (tests/harness.cjs).
